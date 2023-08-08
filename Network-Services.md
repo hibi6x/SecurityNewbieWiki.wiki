@@ -1,4 +1,4 @@
-# Telnet
+###  Telnet
 
 ### Command
 ``Telnet [ip] [port]``  
