@@ -32,5 +32,5 @@ Use 2 channels:
 
 ### Enumerate FTP
 `export iptr=[ip of target machine]`
-`nmap -sV -p- $iptr -oN nmap-$iptr.out` 
+`nmap -sV -p- -T4 $iptr -oN nmap-$iptr.out` 
  
