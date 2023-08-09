@@ -45,4 +45,16 @@ SECTION             FUNCTION
 `-P [path to dictionary]` Points to the file containing the list of possible passwords  
 `-vV`                 Sets verbose mode to very verbose, shows the login+pass combination for each attempt  
 `[machine IP]`            The IP address of the target machine  
-`protocol`          Sets the protocol
+`protocol`          Sets the protocol  
+
+## NFS  
+
+NFS is abbreviation Network File System which allows a system to share directory and files with other computers on the network. NFS users or programs can mount NFS share and access the files and directory on the share.  
+If someone want to access file on NFS share it will connect to NFS deamon (NFSD) using RPC. This RPC call will include parameters:  
+* user ID
+* group ID
+* the name of the file to be accessed
+* the file handle which uniquely identify each file and directory on the server  
+
+### NFS-Common  
+
