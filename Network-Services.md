@@ -57,4 +57,5 @@ If someone want to access file on NFS share it will connect to NFS deamon (NFSD)
 * the file handle which uniquely identify each file and directory on the server  
 
 ### NFS-Common  
+It includes programs such as: lockd, statd, showmount, nfsstat, gssd, idmapd and mount.nfs. Helps to interact with NFS server
 
