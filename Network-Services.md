@@ -59,3 +59,22 @@ If someone want to access file on NFS share it will connect to NFS deamon (NFSD)
 ### NFS-Common  
 It includes programs such as: lockd, statd, showmount, nfsstat, gssd, idmapd and mount.nfs. Helps to interact with NFS server
 
+### Mount
+`mount -t nfs [IP]:[share path] [local mount path] -nolock`  
+
+|**Tag**|**Function**|  
+|-------|------------
+|`sudo` |    Run as root|  
+|`mount`|    Execute the mount command|
+|`-t nfs`|    Type of device to mount, then specifying that it's NFS|
+|`[IP]:[share path]`|    The IP Address of the NFS server, and the name of the share we wish to mount| 
+|`-nolock`|    Specifies not to use NLM locking|  
+
+### Showmount
+showmount queries the mount daemon on a remote host for information about the state of the NFS server on that machine.
+`showmount -e [IP]`   shows nfs shares export list on server
+
+
+
+
+
