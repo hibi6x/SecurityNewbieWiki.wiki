@@ -75,6 +75,11 @@ showmount queries the mount daemon on a remote host for information about the st
 `showmount -e [IP]`   shows nfs shares export list on server
 
 
+### NFS Root Squashing  
+
+Root Squash is special mapping of remote root user to local "nobody" user which has minimal privileges. Let imagine we are mounting on our local machine export from target machine and then if root_squash is set on the export then we will be mapped to minimal privileges w/o possibilities to escalate. If the no_root_squash is set on share then we will be mapped to local root permission on remote device allowing us to elevate priviliges
+
+
 
 
 
