@@ -111,4 +111,9 @@ Run Metasploit with the command (for smtp simplest would be smtp_version, smtp_e
 4. set the options with: `set <option name> <value>`
 5. run command with: `run`
 
+## MYSQL  
 
+Relational database management system (RDBMS) based on SQL. It uses client-server model. Client-server uses language SQL to communicate. It takes and manages these requests and communicates using the MySQL protocol.  
+1. MySQL creates a database for storing and manipulating data, defining the relationship of each table.  
+2. Clients make requests by making specific statements in SQL.  
+3. The server will respond to the client with whatever information has been requested.  
