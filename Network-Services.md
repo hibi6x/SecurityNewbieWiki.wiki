@@ -88,4 +88,27 @@ Root Squash is special mapping of remote root user to local "nobody" user which 
 5. login ssh  
 6. execute SUID executable file  
 
+## SMTP
+
+SMTP stands for Simple Mail Transfer Protocol. In order to send e-mail pair of protocols is required, sending e-mail with SMTP and receiving e-mails with POP/IMAP. SMTP is doing following functions:  
+* verifies whos is sending e-mail with help of SMTP server  
+* sends outgoing e-mail  
+* It the e-mail can't be delivered then the message is send back to the sender  
+
+POP stands for Post Office Protocol, where IMAP means Internet Message Access Protocol. There are both e-mail protocol responsible for downloading the e-mail since POP just download all e-mail from server and imap is just synchronizing e-mails from servers. If you delete e-mail on one computer it will synchornize and e-mail will be deleted on other. Imap is faster than Pop.  
+SMTP uses port 25, not secure anymore and advisable to change  
+
+### Enumerate SMTP  
+
+SMTP commands to enumerate of users VRFY which confirms the names of valid users EXPN which shows the actual address of user's aliases and lists of e-mail. So generally using SMTP commands we can reveal users 
+Enumeration with this command can be done via telnet however Metasploit modules are more handy `smtp_version` will check for version and `smtp_enum` will list users. There are other tools like **smtp-user-enum** which work better on Solaris based OS  
+
+Run Metasploit with the command (for smtp simplest would be smtp_version, smtp_enum:  
+`msfconsole`, good do update before `msfupdate`  
+1. search for module: `search <module_name>`  
+2. select the module: `use <module_name long>  
+3. check options with: `options`  
+4. set the options with: `set <option name> <value>`
+5. run command with: `run`
+
 
