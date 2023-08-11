@@ -121,5 +121,9 @@ Relational database management system (RDBMS) based on SQL. It uses client-serve
 ### SCHEMA  
 In MySQL SCHEMA is the same what database, however in Oracle database SCHEMA represents only part of database which is the tables and other objects owned by single user  
 Crack the hashed password using john the ripper and wordlist, in this case rockyou  
-`john --wordlist=/usr/share/wordlists/rockyou.txt password_hash.txt
+`john --wordlist=/usr/share/wordlists/rockyou.txt password_hash.txt  
 
+Useful metasploit modules for MySQL:  
+* `mysql_sql` run functions again mysql like show version(), show databases  
+* `mysql_schemadump` show databases and columns  
+* `mysql_hashdump` show users and password hashes
