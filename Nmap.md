@@ -1,4 +1,4 @@
-`nmap -sT -A -T4 -sV -v -p- $ip` - TCP connect scan
 
-`export iptr=[ip target]`  
-`nmap -A -p- -v $iptr -oN nmap-$iptr.out` - Syn scan
+`export iptr=[ip target]` 
+`nmap -sT -A -p- -T4 -v $iptr` - TCP connect scan
+`nmap -A -p- -T4 -v $iptr -oN nmap-$iptr.out` - Syn scan
