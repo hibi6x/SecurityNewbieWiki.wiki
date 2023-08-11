@@ -117,3 +117,9 @@ Relational database management system (RDBMS) based on SQL. It uses client-serve
 1. MySQL creates a database for storing and manipulating data, defining the relationship of each table.  
 2. Clients make requests by making specific statements in SQL.  
 3. The server will respond to the client with whatever information has been requested.  
+
+### SCHEMA  
+In MySQL SCHEMA is the same what database, however in Oracle database SCHEMA represents only part of database which is the tables and other objects owned by single user  
+Crack the hashed password using john the ripper and wordlist, in this case rockyou  
+`john --wordlist=/usr/share/wordlists/rockyou.txt password_hash.txt
+
