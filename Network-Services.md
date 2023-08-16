@@ -127,3 +127,15 @@ Useful metasploit modules for MySQL:
 * `mysql_sql` run functions again mysql like show version(), show databases  
 * `mysql_schemadump` show databases and columns  
 * `mysql_hashdump` show users and password hashes
+
+## Gobuster  
+Gobuster is a tool used to brute-force:  
+* URIs (directories and files) in web sites.  
+* DNS subdomains (with wildcard support).  
+* Virtual Host names on target web servers.  
+* Open Amazon S3 buckets  
+* Open Google Cloud buckets  
+* TFTP servers  
+Example:  
+`gobuster -u <URL> -w <wordlist> dir`
+check the webpages from URL with wordlist to get 200
