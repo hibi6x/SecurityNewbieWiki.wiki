@@ -34,19 +34,6 @@ Use 2 channels:
 `export iptr=[ip of target machine]`
 `nmap -sV -p- -T4 $iptr -oN nmap-$iptr.out` 
 
-## HYDRA  
-Hydra is a very fast online password cracking tool, which can perform rapid dictionary attacks against more than 50 Protocols, including Telnet, RDP, SSH, FTP, HTTP, HTTPS, SMB
-`hydra -t 4 -l dale -P /usr/share/wordlists/passwordlist.txt -vV [machine IP] [protocol]`
-
-SECTION             FUNCTION  
-`hydra`               Runs the hydra tool  
-`-t 4 `               Number of parallel connections per target  
-`-l [user]`           Points to the user who's account you're trying to compromise  
-`-P [path to dictionary]` Points to the file containing the list of possible passwords  
-`-vV`                 Sets verbose mode to very verbose, shows the login+pass combination for each attempt  
-`[machine IP]`            The IP address of the target machine  
-`protocol`          Sets the protocol  
-
 ## NFS  
 
 NFS is abbreviation Network File System which allows a system to share directory and files with other computers on the network. NFS users or programs can mount NFS share and access the files and directory on the share.  
